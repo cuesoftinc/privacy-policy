@@ -193,13 +193,31 @@ function clipDescription(text) {
     : DESCRIPTION;
 }
 
-// A page describes itself: its first body paragraph, stripped of markdown,
-// cut at a sentence end for the description and social-card tags.
-function descriptionOf(markdown) {
-  const block = markdown
+// A first sentence over the ceiling is cut at its first clause break, outside any brackets, of at least 60 characters, within the limit.
+function clauseOf(sentence) {
+  const body = sentence.replace(/[.!?]+["')\]’”]*$/u, '');
+  const cut = [...body.matchAll(/[,;:](?=\s)/g)].find(
+    (match) =>
+      match.index >= 60 &&
+      body.slice(0, match.index).split('(').length ===
+        body.slice(0, match.index).split(')').length,
+  )?.index;
+  return cut === undefined || cut >= DESCRIPTION_LIMIT
+    ? ''
+    : `${body.slice(0, cut)}.`;
+}
+
+// A page describes itself: the first body paragraph that yields a whole
+// sentence within the ceiling, else its first sentence cut at a clause break,
+// stripped of markdown, for the description and social-card tags. A page with
+// neither carries the site description; the home page only ever reads its
+// first paragraph, so it keeps the site description rather than borrow a
+// later paragraph's.
+function descriptionOf(markdown, home) {
+  const blocks = markdown
     .split(/\n\s*\n/)
     .map((chunk) => chunk.trim())
-    .find(
+    .filter(
       (chunk) =>
         chunk &&
         !chunk.startsWith('#') &&
@@ -209,16 +227,30 @@ function descriptionOf(markdown) {
         !/^\*\*effective date/i.test(chunk) &&
         chunk.length >= 60,
     );
-  if (!block) return DESCRIPTION;
-  const text = block
-    .split('\n')
-    .map((line) => line.replace(/^\s*(?:[-*]|\d+\.)\s+/, '').trim())
-    .join(' ')
-    .replaceAll(/\[([^\]]+)\]\([^)]*\)/g, '$1')
-    .replaceAll(/[*_`]/g, '')
-    .replaceAll(/\s+/g, ' ')
-    .trim();
-  return clipDescription(text);
+  for (const block of home ? blocks.slice(0, 1) : blocks) {
+    const text = block
+      .split('\n')
+      .map((line) => line.replace(/^\s*(?:[-*]|\d+\.)\s+/, '').trim())
+      .join(' ')
+      .replaceAll(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+      .replaceAll(/[*_`]/g, '')
+      .replaceAll(/\s+/g, ' ')
+      .trim();
+    const description = clipDescription(text);
+    if (home) return description;
+    if (description !== DESCRIPTION) {
+      // A bold label ("Severability.") is a sentence of its own: skip it.
+      const sentence = sentencesOf(text).find(
+        (candidate) =>
+          candidate.length >= 40 && candidate.length <= DESCRIPTION_CEILING,
+      );
+      if (description.length >= 40) return description;
+      if (sentence) return sentence;
+    }
+    const clause = clauseOf(sentencesOf(text)[0] ?? '');
+    if (clause) return clause;
+  }
+  return DESCRIPTION;
 }
 
 /** Every directory that carries a README.md is a page. */
@@ -386,6 +418,7 @@ const meta = new Map(
       {
         markdown,
         title: titleOf(markdown, page ? label(path.basename(page)) : SITE),
+        description: descriptionOf(markdown, page === ''),
       },
     ];
   }),
@@ -626,7 +659,7 @@ if (existsSync(path.join(ROOT, 'llms.txt'))) {
   const list = listed
     .map(
       (page) =>
-        `- [${plain(meta.get(page).title)}](${BASE}/${page ? `${page}/` : ''})`,
+        `- [${plain(meta.get(page).title)}](${BASE}/${page ? `${page}/` : ''}): ${plain(meta.get(page).description)}`,
     )
     .join('\n');
   writeFileSync(
@@ -805,7 +838,7 @@ for (const page of pages) {
     ),
     site: SITE,
     og_alt: escapeHtml(CARD.alt),
-    description: escapeHtml(descriptionOf(markdown)),
+    description: escapeHtml(meta.get(page).description),
     canonical,
     base: BASE,
     og_type: page ? 'article' : 'website',
@@ -901,13 +934,17 @@ for (const [from, to] of Object.entries(REDIRECTS)) {
   mkdirSync(path.dirname(target), { recursive: true });
   writeFileSync(
     target,
+    // The stub's canonical is absolute, like every other page's.
     redirectStubHtml({
       to: `/${to}/`,
       title: 'Moved',
       stylesheet: '/assets/design-system.css',
       storageKey: THEME_KEY,
       render: renderToStaticMarkup,
-    }),
+    }).replace(
+      'rel="canonical" href="/',
+      () => `rel="canonical" href="${BASE}/`,
+    ),
   );
 }
 

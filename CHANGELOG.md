@@ -8,6 +8,19 @@ Releases before 1.1.0 predate this file.
 
 ## [Unreleased]
 
+## [1.6.0] - 2026-11-29
+
+### Added
+
+- Every page has its own search description.
+- The llms.txt page list carries a description per link.
+- A check compares sitemap, llms.txt and robots.txt with the pages.
+
+### Changed
+
+- Redirect pages carry absolute canonical links.
+- Uses design system 1.114.0.
+
 ## [1.5.0] - 2026-11-27
 
 ### Changed

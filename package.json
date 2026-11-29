@@ -1,13 +1,13 @@
 {
   "name": "privacy-policy",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "description": "Cuesoft Privacy Policy: markdown source, built into the brand template.",
   "private": true,
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs",
     "prebuild": "cuesoft-design-assets assets/design-system",
-    "postbuild": "node scripts/check-dashes.mjs && cuesoft-og-card --check && node scripts/check-not-found.mjs && node scripts/check-analytics.mjs && node scripts/check-titles.mjs && node scripts/check-descriptions.mjs",
+    "postbuild": "node scripts/check-dashes.mjs && cuesoft-og-card --check && node scripts/check-not-found.mjs && node scripts/check-analytics.mjs && node scripts/check-titles.mjs && node scripts/check-descriptions.mjs && node scripts/check-seo.mjs",
     "og": "cuesoft-og-card",
     "check:analytics": "node scripts/check-analytics.mjs",
     "check:dashes": "node scripts/check-dashes.mjs",
@@ -16,6 +16,7 @@
     "check:links": "node scripts/check-links.mjs",
     "check:og": "cuesoft-og-card --check",
     "check:not-found": "node scripts/check-not-found.mjs",
+    "check:seo": "node scripts/check-seo.mjs",
     "check:titles": "node scripts/check-titles.mjs",
     "lint": "npm run check:design-system",
     "test": "node --test scripts/index-placement.test.mjs",
@@ -23,7 +24,7 @@
     "format:check": "prettier --check . --ignore-unknown"
   },
   "dependencies": {
-    "@cuesoftinc/design-system": "1.110.0",
+    "@cuesoftinc/design-system": "1.114.0",
     "@datadog/browser-rum": "7.14.0",
     "marked": "^14.1.4",
     "react": "^19.3.0",
