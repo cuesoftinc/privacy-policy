@@ -8,6 +8,19 @@ Releases before 1.1.0 predate this file.
 
 ## [Unreleased]
 
+## [1.7.0] - 2026-11-29
+
+### Added
+
+- Retention periods for Ace conversations in Cueprise™ and Cuelearn™.
+- Your rights: export or erase your Ace conversations.
+- Ace rows in the Cueprise™ list of what the platform holds.
+
+### Fixed
+
+- Ace conversations are no longer described as kept until account deletion.
+- Account export list now includes Ace conversations.
+
 ## [1.6.0] - 2026-11-29
 
 ### Added

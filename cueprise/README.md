@@ -258,12 +258,14 @@ So licensees can describe their deployment accurately in their own privacy
 notices, these are the categories of personal data a Cueprise™ deployment
 stores, depending on which modules the licensee uses:
 
-| Category            | Fields                                                                                                              |
-| ------------------- | ------------------------------------------------------------------------------------------------------------------- |
-| Staff accounts      | Name, email, phone, avatar, role and branch, sign-in history; for Google sign-in, the profile Google returns        |
-| Business customers  | Name, email, phone, tax ID, addresses, credit terms                                                                 |
-| Storefront shoppers | Name, phone (and optional alternate phone), email, delivery and billing addresses, order notes, order history       |
-| Login codes         | For WhatsApp one-time codes: the phone number and a cryptographic hash of the code. The code itself is never stored |
+| Category             | Fields                                                                                                                                                                                                                            |
+| -------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Staff accounts       | Name, email, phone, avatar, role and branch, sign-in history; for Google sign-in, the profile Google returns                                                                                                                      |
+| Business customers   | Name, email, phone, tax ID, addresses, credit terms                                                                                                                                                                               |
+| Storefront shoppers  | Name, phone (and optional alternate phone), email, delivery and billing addresses, order notes, order history                                                                                                                     |
+| Storefront assistant | What a shopper types to the shop’s assistant, its reply, the products, options and actions it showed, the cart total and currency, and the time. A signed-in shopper’s exchange is linked to the shopper; an anonymous one is not |
+| Staff Ace            | The messages a staff member and Ace exchange, the page Ace was opened from, and the changes Ace proposes with whether they were confirmed                                                                                         |
+| Login codes          | For WhatsApp one-time codes: the phone number and a cryptographic hash of the code. The code itself is never stored                                                                                                               |
 
 ### More categories a deployment may hold
 
@@ -457,6 +459,11 @@ do to website data.
 
 - **Licensee data** is kept as the licensee instructs, under the licensing
   agreement and applicable law: see [retention](../handling/retention/).
+- **Ace conversations** are deleted automatically, whatever the licensee
+  instructs: a storefront assistant conversation **90 days** after it is sent,
+  whether or not the shopper signed in, and a staff member’s Ace conversation
+  **1 year** after its last message. A job runs every night. See
+  [retention](../handling/retention/).
 - **A retention setting.** A deployment has a setting where the licensee
   chooses how many whole years a business record it has deleted is kept
   before a daily job removes it. The setting never allows fewer than six
