@@ -221,15 +221,17 @@ which features the Institution uses:
 | Community               | Connection requests between learners who share a course, the message sent with a request, and whether it was accepted or declined                                                                    |
 | Inbox                   | Notifications about your own work, and messages from staff                                                                                                                                           |
 | Certificates            | The holder's name, the course title, the certificate code, the issue date and whether it is valid or revoked                                                                                         |
-| Ace                     | The changes Ace proposes, and whether you confirmed them                                                                                                                                             |
+| Ace                     | The messages you and Ace exchange, the page you opened Ace from, the changes Ace proposes and whether you confirmed them, and the values it suggests for form fields                                 |
 | Subscription enrolments | For a course paid by subscription: the plan name, the amount and currency, and the next payment date. Card details never enter the platform                                                          |
 | Files                   | The file itself, its name, type and size                                                                                                                                                             |
 
 Ace conversations are stored on the platform with your account: the messages
-you and Ace exchange, the page you opened Ace from, the changes it proposed
-and the values it suggested for form fields. The platform has no timer that
-deletes them and no screen to delete one, so a conversation stays until the
-account’s records are deleted at the Institution’s instruction.
+you and Ace exchange, the page you opened Ace from and the changes it
+proposed. A job deletes a conversation, with the changes it proposed, every
+night: **90 days** after its last message, or **1 year** after it for a
+teacher or administrator. There is no screen to delete a conversation, but you
+can ask for one person’s Ace conversations to be exported or erased: see
+[Ace conversations](../rights/your-rights/#ace-conversations).
 
 ### AI
 
@@ -460,6 +462,9 @@ Data on the platform is kept as the institution instructs.
 
 - **While the agreement runs:** Institution data stays until the Institution
   or its users delete it, or the Institution tells us to delete it.
+- **Ace conversations:** deleted automatically, whatever the Institution
+  instructs: **90 days** after the last message, or **1 year** after it for a
+  teacher or administrator.
 - **When the agreement ends:** the Institution can ask for an export of its
   data within **90 days**, and the data is then deleted, unless the
   agreement says otherwise.

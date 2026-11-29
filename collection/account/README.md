@@ -229,7 +229,8 @@ you save there pay for your CueTA™ subscription or your CueHIRE™ invoices.
   expiry, default), your notification choices and, for an account with a
   personnel record, your payout details with the number masked, your identity
   documents (type, status, note and date, not the files) and your work
-  history. To delete, you type DELETE to confirm. The platform keeps the
+  history. It also holds the messages and proposed changes of your Ace
+  conversations in the Cueprise™ platform. To delete, you type DELETE to confirm. The platform keeps the
   request, its date and the date it is due.
 - **Why:** so that you can see and take a copy of your data and ask for your
   account to be deleted without writing to us.

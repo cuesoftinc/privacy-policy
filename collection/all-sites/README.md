@@ -52,6 +52,9 @@ platform provider to generate an answer.
 
 - Conversations live in your browser session and are not linked to an
   account.
+- **Who answers:** Google’s Gemini on Vertex AI. When Vertex AI is busy or
+  unavailable, Anthropic’s Claude may answer a text request instead: see
+  [processors and platforms](../../handling/processors/).
 - Under our agreement with our AI provider, chat inputs are **not used to
   train AI models**.
 - Please do not submit sensitive personal data through the chat.

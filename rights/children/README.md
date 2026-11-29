@@ -48,6 +48,11 @@ enrols a Learner (a student the Institution gives access to) under 18:
 - **AI** drafts lessons, quizzes and marking on Google Gemini, and prompts are
   not used to train models: see the
   [Cuelearn™ notice](../../cuelearn/#ai).
+- **Ace** keeps a Learner’s conversations with it for 90 days after the last
+  message, then deletes them: see the
+  [Cuelearn™ notice](../../cuelearn/#what-is-processed). A parent or guardian
+  can ask the Institution to have a Learner’s Ace conversations exported or
+  erased.
 - **Rights.** A Learner, or a parent or guardian, makes requests to the
   Institution, and we refer any request we receive to it: see
   [exercising rights for a child](../your-rights/#exercising-rights-for-a-child).

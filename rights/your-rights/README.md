@@ -45,6 +45,24 @@ not remove is set out on that page; for anything else, use the steps below.
 5. You may use an authorised agent where your law provides for one; we
    verify the agent’s authority and your identity.
 
+## Ace conversations
+
+The steps above cover your Ace conversations in Cueprise™ and Cuelearn™ too. To
+ask for a copy of the Ace conversations you have had, or to have them erased,
+say so in your request. We export or erase one person’s conversations at a
+time, and we verify who you are first. An erasure deletes every Ace
+conversation that person had, with the changes Ace proposed in them, and
+cannot be undone. In Cueprise™ it also removes the copies held in your stored
+data exports.
+
+On those platforms the Licensee or Institution is the controller, so the
+request goes to it and we carry it out on its instruction: see
+[where we are the processor](#where-we-are-the-processor). If you write to us
+instead, we refer your request to it and help it answer.
+
+Whatever you ask, Ace conversations are also deleted on a schedule: see
+[retention](../../handling/retention/).
+
 ## Automated decisions
 
 We do not make solely automated decisions with legal or similarly

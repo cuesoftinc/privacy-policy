@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Effective date: 22 November 2026**
+**Effective date: 29 November 2026**
 
 This policy explains what personal data the Cuesoft websites collect, why,
 and the rights you have over it, under Nigerian, EU/UK and US law.
@@ -65,7 +65,10 @@ those relationships alongside this policy.
   monitoring and the cookieless visit counts it keeps for the sites that use
   it.
 - Our AI assistant (Ace) processes what you type to it in order to answer;
-  don’t type sensitive personal information into a chat box.
+  don’t type sensitive personal information into a chat box. Where we keep a
+  conversation, we delete it on a schedule, and you can ask for yours to be
+  exported or erased: see [retention](handling/retention/) and
+  [Ace conversations](rights/your-rights/#ace-conversations).
 - You can exercise your rights (access, correction, deletion and more)
   by emailing [hello@cuesoft.io](mailto:hello@cuesoft.io); see
   [your rights](rights/your-rights/).
