@@ -8,6 +8,16 @@ Releases before 1.1.0 predate this file.
 
 ## [Unreleased]
 
+## [1.7.1] - 2026-12-01
+
+### Changed
+
+- Uses design system 1.117.2.
+
+### Fixed
+
+- Not-found page buttons take the standard height.
+
 ## [1.7.0] - 2026-11-29
 
 ### Added
