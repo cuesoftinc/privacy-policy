@@ -126,8 +126,10 @@ parent or guardian.
 - **Retention:** a capture you do not save, or one that fails, is deleted
   with its photos within 24 hours. The photos of a saved capture are
   deleted 30 days after you save it; the measurements stay until you
-  delete them or your account. Deleted files remain in our storage
-  provider’s recovery copy for up to 7 more days.
+  delete them or your account. The copy attached to an order is erased 30
+  days after a withdrawn or declined order closes, and when you delete
+  your account. Deleted files remain in our storage provider’s recovery
+  copy for up to 7 more days.
 - **Legal basis:** your consent, which Apparule asks for before your first
   capture (GDPR Art. 6(1)(a), and consent under NDPA s. 25). You can
   withdraw it by deleting your captures or your account.
@@ -236,7 +238,10 @@ Sponsored label.
   if a dispute needs it. The designer needs the delivery details to deliver.
 - **Retention:** the delivery details and the measurement copy stay with the
   order record, which is kept as a transaction record: see
-  [payments](#payments) for how long.
+  [payments](#payments) for how long. When the customer deletes their
+  account, the order keeps only the country it was sent to: the recipient’s
+  name, phone number and address, the measurement copy, the notes, the
+  tracking reference and the dispute description are erased.
 - **Legal basis:** performing the contract (GDPR Art. 6(1)(b)), and our legal
   obligation to keep transaction records (Art. 6(1)(c)).
 
@@ -372,7 +377,8 @@ using your account.
   access to your Apple ID first.
   - **What is deleted, for every account:** your name, email, username,
     photo, bio, location and sign-in links; a designer’s name, bio and bank
-    details; your captures, measurements and 3D body; and your posts and
+    details; your captures, measurements (with the copy on each order you
+    placed) and 3D body; and your posts and
     stories with their photos and videos, your live recordings, comments,
     likes, saves, reposts, follows, blocks, the reports you made, your
     notifications, your event replies and the events you hosted. The words,
@@ -381,9 +387,12 @@ using your account.
     Notifications and report previews in other people’s accounts that name
     you are removed too.
   - **What is kept:** the orders you placed or received, with their
-    delivery details, payments and payouts, and the charges, receipts and
-    ledger entries of sponsored posts you paid for, are kept as transaction
-    records (see [payments](#payments)). If you have any, your account stays
+    amounts, dates and the country they were sent to, their payments and
+    payouts, and the charges, receipts and ledger entries of sponsored posts
+    you paid for, are kept as transaction records (see
+    [payments](#payments)). On an order you placed, the recipient’s name,
+    phone number and address, the measurement copy, your notes and the
+    tracking reference are erased. If you have any, your account stays
     on them as an anonymous record named Deleted user, which keeps nothing
     about you but the date the account was made. An order’s thread messages
     stay with the order until they are deleted, 30 days after it closes.
