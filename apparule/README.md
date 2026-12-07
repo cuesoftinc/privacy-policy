@@ -372,21 +372,24 @@ using your account.
   access to your Apple ID first.
   - **What is deleted, for every account:** your name, email, username,
     photo, bio, location and sign-in links; a designer’s name, bio and bank
-    details; your captures, measurements and 3D body; and your posts,
-    stories, comments, likes, saves, reposts, follows, blocks, the reports
-    you made, your notifications, your event replies and the events you
-    hosted. The words, photos and reactions of the messages you sent are
-    erased, so the other members see that a message was deleted, and you
-    leave every chat. Notifications and report previews in other people’s
-    accounts that name you are removed too.
+    details; your captures, measurements and 3D body; and your posts and
+    stories with their photos and videos, your live recordings, comments,
+    likes, saves, reposts, follows, blocks, the reports you made, your
+    notifications, your event replies and the events you hosted. The words,
+    photos and reactions of the messages you sent are erased, so the other
+    members see that a message was deleted, and you leave every chat.
+    Notifications and report previews in other people’s accounts that name
+    you are removed too.
   - **What is kept:** the orders you placed or received, with their
     delivery details, payments and payouts, and the charges, receipts and
     ledger entries of sponsored posts you paid for, are kept as transaction
     records (see [payments](#payments)). If you have any, your account stays
-    on them as an anonymous record named Deleted user, with nothing else on
-    it. An order’s thread messages stay with the order until they are
-    deleted, 30 days after it closes. Reports other people made about you
-    stay as safety records, without your name or what you posted.
+    on them as an anonymous record named Deleted user, which keeps nothing
+    about you but the date the account was made. An order’s thread messages
+    stay with the order until they are deleted, 30 days after it closes.
+    Reports other people made about you stay as safety records, without
+    your name or what you posted, and the copies a report holds as evidence
+    are deleted within 30 days of the report.
 - Every other right, and how to exercise it, is on
   [your rights](../rights/your-rights/).
 
