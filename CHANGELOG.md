@@ -8,6 +8,21 @@ Releases before 1.1.0 predate this file.
 
 ## [Unreleased]
 
+## [1.8.0] - 2026-12-08
+
+### Changed
+
+- Apparule notice covers sign-in with Apple and emailed codes.
+- Apparule notice describes age bands and protections for under 18s.
+- Apparule notice covers posts, stories, direct messages and sponsored posts.
+- Apparule notice explains the automatic checks on uploads.
+- Apparule notice states the 30-day account deletion and what is kept.
+- Processors page lists Stripe, Apple and Google Play Integrity for Apparule.
+
+### Removed
+
+- Apparule push notification claim, which neither app uses.
+
 ## [1.7.1] - 2026-12-01
 
 ### Changed
