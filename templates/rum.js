@@ -21,14 +21,10 @@
     trackUserInteractions: true,
     trackLongTasks: true,
     defaultPrivacyLevel: 'mask-user-input',
-    // A CSP report against a policy this static page never sent (Cloudflare injects one reporting to csp-reporting.cloud*) is not ours.
+    // This static page sets no CSP, so every csp_violation report comes from a policy injected in front of it and is not ours.
     beforeSend: function (event) {
       var error = event.type === 'error' ? event.error : undefined;
-      if (!error || !/^csp_violation:/.test(error.message || '')) return true;
-      if (error.csp && error.csp.disposition === 'report') return false;
-      return !/report-(?:uri|to)\s+(?:https?:)?(?:\/\/)?csp-reporting\.cloud/i.test(
-        (error.stack || '') + ' ' + (error.message || ''),
-      );
+      return !(error && /^csp_violation:/.test(error.message || ''));
     },
   });
 })();
