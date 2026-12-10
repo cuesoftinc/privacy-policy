@@ -14,7 +14,7 @@ Releases before 1.1.0 predate this file.
 
 ### Fixed
 
-- Browser telemetry drops CSP reports from policies the page never sent.
+- Browser telemetry drops every CSP violation report; these pages set no CSP.
 
 ## [1.8.0] - 2026-12-08
 

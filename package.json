@@ -19,7 +19,7 @@
     "check:seo": "node scripts/check-seo.mjs",
     "check:titles": "node scripts/check-titles.mjs",
     "lint": "npm run check:design-system",
-    "test": "node --test scripts/index-placement.test.mjs",
+    "test": "node --test scripts/index-placement.test.mjs scripts/rum-before-send.test.mjs",
     "format": "prettier --write . --ignore-unknown",
     "format:check": "prettier --check . --ignore-unknown"
   },
