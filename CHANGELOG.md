@@ -8,6 +8,10 @@ Releases before 1.1.0 predate this file.
 
 ## [Unreleased]
 
+### Changed
+
+- Apparule notice names Datadog for crash reports and usage diagnostics.
+
 ### Fixed
 
 - Browser telemetry drops CSP reports from policies the page never sent.
