@@ -1,6 +1,6 @@
 # Apparule Privacy Notice
 
-**Effective date: 8 December 2026**
+**Effective date: 10 December 2026**
 
 This notice covers **Apparule**: the web app at **apparule.cuesoft.io** and
 the Apparule mobile app, a social app for fashion where you follow
@@ -307,9 +307,11 @@ may [object](../rights/your-rights/).
   for a capture and to film a story, the microphone for a story’s sound,
   and where you attach a picture it lets you choose one from your library.
   It never asks for your location or your contacts.
-- **No tracking software:** Apparule’s apps carry no analytics, crash
-  reporting or advertising software, and do not use your device’s
-  advertising identifier.
+- **Diagnostics:** Apparule’s web and mobile apps send crash reports and
+  usage diagnostics (screens opened, app errors, request timings) to
+  Datadog, our monitoring provider, so we can find and fix problems. They
+  carry no advertising software and do not use your device’s advertising
+  identifier.
 
 ## Where Your Data Is Held
 
