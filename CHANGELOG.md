@@ -8,6 +8,10 @@ Releases before 1.1.0 predate this file.
 
 ## [Unreleased]
 
+### Fixed
+
+- Browser telemetry drops CSP reports from policies the page never sent.
+
 ## [1.8.0] - 2026-12-08
 
 ### Changed
