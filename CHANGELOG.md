@@ -10,6 +10,7 @@ Releases before 1.1.0 predate this file.
 
 ### Changed
 
+- Design system updated to 1.128.0.
 - Apparule notice names Datadog for crash reports and usage diagnostics.
 
 ### Fixed
