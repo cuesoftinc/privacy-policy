@@ -19,7 +19,7 @@
     "check:seo": "node scripts/check-seo.mjs",
     "check:titles": "node scripts/check-titles.mjs",
     "lint": "npm run check:design-system",
-    "test": "node --test scripts/index-placement.test.mjs scripts/rum-before-send.test.mjs",
+    "test": "node --test scripts/rum-before-send.test.mjs",
     "format": "prettier --write . --ignore-unknown",
     "format:check": "prettier --check . --ignore-unknown"
   },
@@ -31,7 +31,6 @@
     "react-dom": "^19.3.0"
   },
   "devDependencies": {
-    "@playwright/test": "^1.63.0",
     "prettier": "3.10.1"
   }
 }

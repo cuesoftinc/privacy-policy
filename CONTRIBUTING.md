@@ -9,8 +9,7 @@ The pages are built on `@cuesoftinc/design-system`, a private package on GitHub
 Packages, while this repository is public. Building needs read access to the
 `@cuesoftinc` scope: export `NODE_AUTH_TOKEN` with a token that has
 `read:packages`, then run `make help` for the targets: `make install`,
-`make build`, `make lint`, `make links`, `make seo`, `make test` (after
-`make chromium` once), `make og` and `make format-check`.
+`make build`, `make lint`, `make links`, `make seo`, `make test`, `make og` and `make format-check`.
 
 Without that access you can still edit the Markdown and open a pull request;
 a maintainer builds it.

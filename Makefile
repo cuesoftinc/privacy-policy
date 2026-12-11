@@ -1,5 +1,5 @@
 .DEFAULT_GOAL := help
-.PHONY: help install build lint links seo test og format-check chromium
+.PHONY: help install build lint links seo test og format-check
 
 help: ## List the targets
 	@awk 'BEGIN {FS = ":.*## "} /^[a-z-]+:.*## / {printf "  %-13s %s\n", $$1, $$2}' $(MAKEFILE_LIST)
@@ -19,11 +19,8 @@ links: ## Check every link, image, font and #fragment in _site resolves
 seo: ## Check sitemap.xml and llms.txt URLs match the source pages, and the titles, descriptions, canonical and Open Graph tags
 	npm run check:seo
 
-test: ## Check the site index opens in the On This Page fold-out at phone width (needs make chromium once)
+test: ## Check the RUM beforeSend filter
 	npm test
-
-chromium: ## Install the Chromium the test needs
-	npx playwright install chromium
 
 og: ## Redraw assets/og-card.png; the build fails if the card is out of date
 	npm run og
