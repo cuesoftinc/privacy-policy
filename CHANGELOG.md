@@ -8,6 +8,10 @@ Releases before 1.1.0 predate this file.
 
 ## [Unreleased]
 
+### Removed
+
+- Phone-width site index browser test and its Chromium step
+
 ### Changed
 
 - Design system updated to 1.128.0.
