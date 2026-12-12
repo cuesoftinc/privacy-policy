@@ -8,6 +8,10 @@ Releases before 1.1.0 predate this file.
 
 ## [Unreleased]
 
+### Changed
+
+- Apparule notice describes parent confirmation and the model training opt-in.
+
 ## [1.8.1] - 2026-12-11
 
 ### Removed

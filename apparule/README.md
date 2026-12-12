@@ -41,17 +41,14 @@ consent for your photos below. See [children](../rights/children/).
 When you create an account, Apparule asks whether you are 13 to 17 or 18
 and over. It records only that age band and when you chose it, never your
 date of birth. If you choose 13 to 17, you confirm that a parent or
-guardian agrees before you continue. The app may ask for a parent’s or
-guardian’s email address on that step: it is not sent to us or kept, and we
-send no email to a parent or guardian. A 13 to 17 account is shown no
+guardian agrees before you continue. The app asks for a parent’s or guardian’s name and email address on that step, and we email them a link to confirm. We use them only for that: a link that is replaced or runs out loses them 30 days later, and those of a parent who approved or declined stay with that decision until the account is deleted. A 13 to 17 account is shown no
 sponsored posts, cannot host a live stream, and can be messaged by an adult
 only when it follows that adult or shares an order with them. The band
 cannot be raised from 13 to 17 to 18 and over from the account itself.
 
 Signing in tells you that by continuing you agree to the Terms and this
 notice, and the service keeps your account’s acceptance of each of them,
-with its version and the time. We do not collect a separate record from a
-parent or guardian.
+with its version and the time. For a 13 to 17 account we also record the parent’s or guardian’s decision, with the version of the terms and of this notice it covered and the time.
 
 ## What Is Required and What Is Optional
 
@@ -121,11 +118,9 @@ parent or guardian.
   opt-in that lets us use them to improve Apparule’s measurement model.
   It is off unless you switch it on, and you can switch it off at any
   time, after which what you gave is removed from our training data.
-  Apparule does not offer that opt-in yet, so nothing you capture today is
-  used this way.
+  The opt-in is open only to accounts aged 18 and over, and what you gave is removed from our training data in the next daily run after you switch it off.
 - **Retention:** a capture you do not save, or one that fails, is deleted
-  with its photos within 24 hours. The photos of a saved capture are
-  deleted 30 days after you save it; the measurements stay until you
+  with its photos within 24 hours. The photos of a saved capture are deleted 30 days after you save it, except copies kept under the opt-in above, which stay until you switch it off or delete that capture or your account; the measurements stay until you
   delete them or your account. The copy attached to an order is erased 30
   days after a withdrawn or declined order closes, and when you delete
   your account. Deleted files remain in our storage provider’s recovery
