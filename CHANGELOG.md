@@ -11,6 +11,7 @@ Releases before 1.1.0 predate this file.
 ### Changed
 
 - Apparule notice describes parent confirmation and the model training opt-in.
+- Design system updated to 1.128.1.
 
 ## [1.8.1] - 2026-12-11
 
