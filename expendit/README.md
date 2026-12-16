@@ -79,8 +79,7 @@ notice.
 - **What happens:** the file you upload (a CSV, spreadsheet, PDF or image)
   is read into transactions you review before anything enters your books.
 - **The file itself** is deleted within an hour of being read or
-  discarded, and our storage provider keeps a recovery copy for up to 7
-  more days. The import’s record (the file’s name, type and size, the rows
+  discarded. The import’s record (the file’s name, type and size, the rows
   it produced and a summary) is deleted 90 days after you confirm or
   discard it.
 - **Legal basis:** performing the contract (GDPR Art. 6(1)(b)).
