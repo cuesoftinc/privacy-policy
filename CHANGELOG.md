@@ -8,6 +8,8 @@ Releases before 1.1.0 predate this file.
 
 ## [Unreleased]
 
+## [1.8.4] - 2026-12-17
+
 ### Changed
 
 - Design system updated to 1.130.0.
