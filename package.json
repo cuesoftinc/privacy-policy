@@ -26,9 +26,9 @@
   "dependencies": {
     "@cuesoftinc/design-system": "1.130.0",
     "@datadog/browser-rum": "7.14.0",
-    "marked": "^14.1.4",
-    "react": "^19.3.0",
-    "react-dom": "^19.3.0"
+    "marked": "^18.4.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
     "prettier": "3.10.1"
