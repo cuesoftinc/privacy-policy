@@ -54,9 +54,18 @@ jobs:
         with:
           path: _site
 
+  guard:
+    if: github.event_name != 'pull_request'
+    uses: cuesoftinc/.github/.github/workflows/release-guard.yml@main
+    permissions:
+      checks: read
+      contents: read
+    with:
+      ci-checks: pages · verify
+
   deploy:
     if: github.event_name != 'pull_request'
-    needs: build
+    needs: [build, guard]
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -71,3 +80,6 @@ jobs:
       - id: deployment
         name: Deploy to GitHub Pages
         uses: actions/deploy-pages@v5
+
+  release-guard-lint:
+    uses: cuesoftinc/.github/.github/workflows/release-guard-lint.yml@main
