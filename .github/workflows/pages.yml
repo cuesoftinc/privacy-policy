@@ -57,7 +57,7 @@ jobs:
 
   guard:
     if: github.event_name != 'pull_request'
-    uses: cuesoftinc/.github/.github/workflows/release-guard.yml@main
+    uses: cuesoftinc/.github/.github/workflows/release-guard.yml@v1
     permissions:
       checks: read
       contents: read
@@ -83,4 +83,4 @@ jobs:
         uses: actions/deploy-pages@v5
 
   release-guard-lint:
-    uses: cuesoftinc/.github/.github/workflows/release-guard-lint.yml@main
+    uses: cuesoftinc/.github/.github/workflows/release-guard-lint.yml@v1
