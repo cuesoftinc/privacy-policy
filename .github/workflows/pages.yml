@@ -59,6 +59,7 @@ jobs:
     if: github.event_name != 'pull_request'
     uses: cuesoftinc/.github/.github/workflows/release-guard.yml@v1
     permissions:
+      actions: read
       checks: read
       contents: read
     with:
