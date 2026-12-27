@@ -1,6 +1,6 @@
 # Cueprise™ Privacy Notice
 
-**Effective date: 22 November 2026**
+**Effective date: 27 December 2026**
 
 This notice covers **Cueprise™** in both the places you meet it: the
 website at **cueprise.cuesoft.io**, where you can read about the product and
@@ -328,10 +328,33 @@ is and is not.
 
 ### Integrations
 
-A licensee can connect QuickBooks, Airtable, Google Ads, Meta and Microsoft
-sign-in to its deployment. The licensee chooses whether to connect each one
-and what it shares, and each provider handles what it receives under its own
-privacy policy.
+A licensee can connect services such as QuickBooks, Airtable, Google Ads,
+Meta, TikTok and Microsoft sign-in to its deployment. The licensee chooses
+whether to connect each one and what it shares, and each provider handles what
+it receives under its own privacy policy.
+
+#### TikTok
+
+When someone at the licensee signs in with TikTok, we ask for permission to
+see the account's basic profile and to publish videos to it.
+
+- **What we use them for:** to show which account is connected, to read what
+  that account may post (its name, username, picture, who can view, whether
+  comments, duets and stitches are allowed, and the longest video), and to
+  publish a video a person has approved, with the choices they made. A
+  licensee may instead post to TikTok through Buffer, which then receives the
+  video and its caption.
+- **What we store:** the account's ID and display name, who connected it and
+  when, the access and refresh tokens (encrypted), the choices made for each
+  video, and TikTok's ID for the post. The username, picture and posting
+  limits are read when needed and not stored.
+- **What we do not do:** we do not read the account's other videos, followers
+  or messages.
+- **TikTok's part:** TikTok handles data on its service under the
+  [TikTok Privacy Policy](https://www.tiktok.com/legal/privacy-policy).
+- **Removing access:** disconnect TikTok in Cueprise™, which deletes the
+  stored tokens and account details. You can also remove it in the TikTok
+  app's settings. A published video stays on TikTok until it is deleted there.
 
 ### When Cuesoft is the processor
 
