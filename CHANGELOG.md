@@ -11,6 +11,8 @@ Releases before 1.1.0 predate this file.
 ### Added
 
 - Cueprise notice describes the TikTok connection; effective 27 December 2026.
+- Cueprise notice says that disconnecting asks TikTok to remove our access;
+  effective 29 December 2026.
 
 ## [1.8.4] - 2026-12-17
 
