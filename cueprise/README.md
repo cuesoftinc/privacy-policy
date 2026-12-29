@@ -1,6 +1,6 @@
 # Cueprise™ Privacy Notice
 
-**Effective date: 27 December 2026**
+**Effective date: 29 December 2026**
 
 This notice covers **Cueprise™** in both the places you meet it: the
 website at **cueprise.cuesoft.io**, where you can read about the product and
@@ -353,8 +353,9 @@ see the account's basic profile and to publish videos to it.
 - **TikTok's part:** TikTok handles data on its service under the
   [TikTok Privacy Policy](https://www.tiktok.com/legal/privacy-policy).
 - **Removing access:** disconnect TikTok in Cueprise™, which deletes the
-  stored tokens and account details. You can also remove it in the TikTok
-  app's settings. A published video stays on TikTok until it is deleted there.
+  stored tokens and account details and asks TikTok to remove our access. You
+  can also remove it in the TikTok app's settings. A published video stays on
+  TikTok until it is deleted there.
 
 ### When Cuesoft is the processor
 
