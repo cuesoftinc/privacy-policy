@@ -327,8 +327,8 @@ legitimate interests, we have balanced them against your rights, and you may
   [international transfers](../../handling/transfers/).
 - **How long it stays:** what you send us is kept while we deal
   with your application or enquiry, and afterwards only as long as we need
-  them for follow-up questions, legal claims or legal duties. You can ask us
-  to delete them sooner. Portal records are kept while the engagement runs
+  it for follow-up questions, legal claims or legal duties. You can ask us
+  to delete it sooner. Portal records are kept while the engagement runs
   and then as the signed agreement and tax and company law require: see
   [retention](../../handling/retention/).
 

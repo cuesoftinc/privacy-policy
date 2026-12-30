@@ -235,8 +235,8 @@ rights.
   [international transfers](../../handling/transfers/).
 - **How long it stays:** what you send us is kept while we deal
   with your application or enquiry, and afterwards only as long as we need
-  them for follow-up questions, legal claims or legal duties. You can ask us
-  to delete them sooner. An intern’s personnel record is kept for the
+  it for follow-up questions, legal claims or legal duties. You can ask us
+  to delete it sooner. An intern’s personnel record is kept for the
   engagement and six years after: see [retention](../../handling/retention/).
   Portal records, and the project, pull request and commit records and the
   leaderboard of members, are kept while the programme runs and until you

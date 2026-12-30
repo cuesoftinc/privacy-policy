@@ -60,9 +60,9 @@ data terms and by the rest of this notice.
   confirmation email. Airtable and Brevo act as our processors: see
   [processors and platforms](../handling/processors/).
 - **How long we keep it:** what you send us is kept while we deal with your
-  application or enquiry, and afterwards only as long as we need them for
+  application or enquiry, and afterwards only as long as we need it for
   follow-up questions, legal claims or legal duties. You can ask us to delete
-  them sooner: see [retention](../handling/retention/).
+  it sooner: see [retention](../handling/retention/).
 - **Transfers:** these providers may handle your data outside your country,
   under the safeguards on the
   [transfers page](../handling/transfers/).
