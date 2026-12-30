@@ -13,6 +13,15 @@ Releases before 1.1.0 predate this file.
 - Cueprise notice describes the TikTok connection; effective 27 December 2026.
 - Cueprise notice says that disconnecting asks TikTok to remove our access;
   effective 29 December 2026.
+- Cueprise notice names Mono among the providers.
+- CueTA page says when an unpaid enrolment ends.
+
+### Changed
+
+- Retention wording for applications and enquiries updated.
+- Cuelearn voice wording updated on the notice and country pages.
+- Paystack is in the transfer table; security page updated; effective
+  30 December 2026.
 
 ## [1.8.4] - 2026-12-17
 

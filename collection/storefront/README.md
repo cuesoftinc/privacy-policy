@@ -196,9 +196,10 @@ legitimate interests, we have balanced them against your rights, and you may
 - **Where it goes:** some of these providers are outside your country, and the
   safeguards that cover each transfer are on
   [international transfers](../../handling/transfers/).
-- **How long it stays:** records of inactive enquiries are deleted or
-  anonymised within 24 months of last contact, unless a legal duty requires
-  longer: see [retention](../../handling/retention/).
+- **How long it stays:** what you send us is kept while we deal with your
+  application or enquiry, and afterwards only as long as we need it for
+  follow-up questions, legal claims or legal duties. You can ask us to delete
+  it sooner: see [retention](../../handling/retention/).
 
 ## Your rights on this site
 

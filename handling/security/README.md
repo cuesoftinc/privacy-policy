@@ -4,9 +4,6 @@ We apply proportionate technical and organisational safeguards:
 
 - **Encrypted transport (TLS) everywhere**: every Cuesoft property is
   HTTPS-only.
-- **Edge protection and origin controls**: our APIs answer only requests
-  that arrive through our edge security layer; requests that bypass it are
-  rejected.
 - **Least-privilege access**: form records and infrastructure are
   accessible only to the people who need them for their role, and access
   is revocable per engagement.

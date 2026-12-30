@@ -1,6 +1,6 @@
 # Cueprise™ Privacy Notice
 
-**Effective date: 29 December 2026**
+**Effective date: 30 December 2026**
 
 This notice covers **Cueprise™** in both the places you meet it: the
 website at **cueprise.cuesoft.io**, where you can read about the product and
@@ -59,9 +59,10 @@ data terms and by the rest of this notice.
   holds requests sent before November 2026, and Brevo sends the
   confirmation email. Airtable and Brevo act as our processors: see
   [processors and platforms](../handling/processors/).
-- **How long we keep it:** records of inactive enquiries are deleted or
-  anonymised within 24 months of last contact, unless a legal duty requires
-  longer: see [retention](../handling/retention/).
+- **How long we keep it:** what you send us is kept while we deal with your
+  application or enquiry, and afterwards only as long as we need it for
+  follow-up questions, legal claims or legal duties. You can ask us to delete
+  it sooner: see [retention](../handling/retention/).
 - **Transfers:** these providers may handle your data outside your country,
   under the safeguards on the
   [transfers page](../handling/transfers/).
@@ -407,6 +408,7 @@ processing chain:
 | Google (Gemini on Vertex AI)      | Ace, picture tools and drafted content                                 | Your prompt, the record context needed to answer it, and any pictures you choose                                                                                                                                                                                                                                           |
 | Anthropic                         | Ace and drafted content, when Vertex AI is busy or unavailable         | Your prompt, the record context needed to answer it, and any pictures you attach                                                                                                                                                                                                                                           |
 | Google Maps Platform              | Address search and location suggestions                                | The text you type in an address field, and your current location if you choose to use it                                                                                                                                                                                                                                   |
+| Mono                              | Bank feeds and bank payments, where the business uses them             | Bank account details and transactions                                                                                                                                                                                                                                                                                      |
 
 Separately, **Datadog** processes the service telemetry described below.
 Because Cuesoft is the controller of that telemetry, Datadog acts there as

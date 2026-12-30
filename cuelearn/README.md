@@ -249,7 +249,7 @@ never use it.
   the feature needs: for example a lesson's topic to draft it, or a
   learner's answers to mark them.
 - **Voice-overs:** a lesson can be read aloud in one of Google's ready-made
-  Gemini voices, or in the teacher's cloned voice described below.
+  Gemini voices, or the teacher can record it, as described below.
 - **Ace:** Ace answers questions and can propose changes, such as a new
   lesson title. It makes a change only after you confirm it.
 - **A teacher checks:** a teacher can review any marked attempt, add a note
@@ -262,8 +262,9 @@ never use it.
 
 ### A teacher's voice
 
-A teacher's cloned voice is made only with that teacher's explicit consent.
-It is deleted when the teacher withdraws that consent.
+A lesson can be read aloud in a ready-made AI voice, or the teacher can record
+it. No one may upload a recording of another person's voice without that
+person's permission.
 
 ### Exams
 
@@ -468,7 +469,6 @@ Data on the platform is kept as the institution instructs.
 - **When the agreement ends:** the Institution can ask for an export of its
   data within **90 days**, and the data is then deleted, unless the
   agreement says otherwise.
-- **A teacher's cloned voice:** deleted when the teacher withdraws consent.
 - **Service telemetry:** no more than **30 days**.
 - **Relationship data:** as the [retention page](../handling/retention/)
   and the agreement provide.

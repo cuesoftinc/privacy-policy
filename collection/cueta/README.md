@@ -50,7 +50,8 @@ check the price, and pay with a card saved on your account.
   your account. If a payment on your subscription does not go through, your
   account stays open for now, new content waits, and your access to your
   courses can pause until the payment is made: update your card or pay the
-  invoice and it opens again.
+  invoice and it opens again. If the payment has still not gone through by the
+  date shown on your subscription page, your enrolment ends.
 - **Stopping:** you can cancel your subscription from your subscription page at
   any time. That stops future charges, and your courses stay open until the end
   of the period you have paid for. You can add another card and make it your
