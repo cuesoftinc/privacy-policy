@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Effective date: 29 November 2026**
+**Effective date: 30 December 2026**
 
 This policy explains what personal data the Cuesoft websites collect, why,
 and the rights you have over it, under Nigerian, EU/UK and US law.

@@ -116,9 +116,8 @@ meet its security and breach duties: see the
 
 We do not ask for special-category data (Art. 9) on our websites. Where a
 product may handle it, we rely on your explicit consent (Art. 9(2)(a)), which
-you can withdraw: Apparule asks before your first body photo, Expendit asks
-before its AI reads your statements, and a Cuelearn™ Teacher’s cloned voice is
-made only with that Teacher’s explicit consent.
+you can withdraw: Apparule asks before your first body photo, and Expendit asks
+before its AI reads your statements.
 
 Biometric data is special-category data only when it is processed to
 identify a person uniquely (Art. 4(14) and Art. 9(1), and Recital 51 for
@@ -131,9 +130,6 @@ photographs). None of the following is processed that way:
   your measurements and are never used to recognise who you are. If a photo
   happens to show something about your health, the explicit consent you
   give before your first capture covers it (Art. 9(2)(a)).
-- **A Cuelearn™ Teacher’s cloned voice:** it is made to read lessons aloud,
-  not to identify the Teacher, and only with the Teacher’s explicit consent,
-  which also meets Art. 9(2)(a).
 
 ## Children
 

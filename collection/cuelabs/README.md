@@ -233,15 +233,15 @@ rights.
 - **Where it goes:** some of these providers are outside your country, and the
   safeguards that cover each transfer are on
   [international transfers](../../handling/transfers/).
-- **How long it stays:** records of unsuccessful or inactive applications are
-  deleted or anonymised within 24 months of last contact, unless a legal duty
-  requires longer, and an intern’s personnel record is kept for the engagement
-  and six years after: see [retention](../../handling/retention/).
+- **How long it stays:** what you send us is kept while we deal
+  with your application or enquiry, and afterwards only as long as we need
+  them for follow-up questions, legal claims or legal duties. You can ask us
+  to delete them sooner. An intern’s personnel record is kept for the
+  engagement and six years after: see [retention](../../handling/retention/).
   Portal records, and the project, pull request and commit records and the
   leaderboard of members, are kept while the programme runs and until you
-  ask us to delete them. Apart from the unsuccessful or inactive applications
-  above, nothing deletes them automatically. The leaderboard is worked out
-  from those records each time a member opens it.
+  ask us to delete them. The leaderboard is worked out from those records each
+  time a member opens it.
 
 ## Your rights on this site
 

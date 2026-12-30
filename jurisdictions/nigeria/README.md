@@ -110,8 +110,7 @@ belief and political opinion, unless a stated condition applies, such as the
 data subject’s explicit consent. We do not ask for it on our websites. Where a
 product handles data that may be sensitive, we rely on your explicit consent,
 which you can withdraw: Apparule asks for consent before your first body
-photo, Expendit asks before its AI reads your statements, and a Cuelearn™
-Teacher’s cloned voice is made only with that Teacher’s explicit consent.
+photo, and Expendit asks before its AI reads your statements.
 
 The NDPA counts biometric data as sensitive only when it is processed to
 identify a person uniquely (s. 65). None of the following is processed that
@@ -124,9 +123,6 @@ way:
   your measurements and are never used to recognise who you are. If a photo
   happens to show something about your health, the explicit consent you
   give before your first capture covers it (s. 30(1)(a)).
-- **A Cuelearn™ Teacher’s cloned voice:** it is made to read lessons aloud,
-  not to identify the Teacher, and only with the Teacher’s explicit consent,
-  which also meets s. 30(1)(a).
 
 ## Children and the NDPA
 

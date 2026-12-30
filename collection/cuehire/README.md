@@ -325,10 +325,11 @@ legitimate interests, we have balanced them against your rights, and you may
 - **Where it goes:** some of these providers are outside your country, and the
   safeguards that cover each transfer are on
   [international transfers](../../handling/transfers/).
-- **How long it stays:** records of inactive enquiries are deleted or
-  anonymised within 24 months of last contact, unless a legal duty requires
-  longer, and portal records are kept while the engagement runs and then as
-  the signed agreement and tax and company law require: see
+- **How long it stays:** what you send us is kept while we deal
+  with your application or enquiry, and afterwards only as long as we need
+  them for follow-up questions, legal claims or legal duties. You can ask us
+  to delete them sooner. Portal records are kept while the engagement runs
+  and then as the signed agreement and tax and company law require: see
   [retention](../../handling/retention/).
 
 ## Your rights on this site
