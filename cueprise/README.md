@@ -1,6 +1,6 @@
 # Cueprise™ Privacy Notice
 
-**Effective date: 30 December 2026**
+**Effective date: 8 January 2027**
 
 This notice covers **Cueprise™** in both the places you meet it: the
 website at **cueprise.cuesoft.io**, where you can read about the product and
@@ -330,9 +330,42 @@ is and is not.
 ### Integrations
 
 A licensee can connect services such as QuickBooks, Airtable, Google Ads,
-Meta, TikTok and Microsoft sign-in to its deployment. The licensee chooses
-whether to connect each one and what it shares, and each provider handles what
-it receives under its own privacy policy.
+Meta, YouTube, TikTok and Microsoft sign-in to its deployment. The licensee
+chooses whether to connect each one and what it shares, and each provider
+handles what it receives under its own privacy policy.
+
+#### YouTube
+
+Cueprise™ uses **YouTube API Services**. When someone at the licensee signs in
+with Google to connect a YouTube channel, we ask for two permissions: to
+upload videos, and to view the YouTube account.
+
+- **What we use them for:** to find the channel, to upload a video a person
+  has prepared, had approved and published in Cueprise™, and to show the
+  channel's subscriber count and the views, likes and comment counts of those
+  videos.
+- **What we store:** the ID and name of each channel the sign-in offers, who
+  connected it and when, the access and refresh tokens (encrypted), the ID and
+  link of each uploaded video, and those counts, including a daily record of
+  the subscriber count.
+- **What we do not do:** we do not read watch history, and we do not use this
+  data for advertising or to train AI models.
+- **Google's part:** Google handles data on YouTube under the
+  [Google Privacy Policy](https://policies.google.com/privacy).
+- **Removing access:** disconnect YouTube in Cueprise™, which deletes the
+  stored tokens, the list of channels, the video links, the counts and the
+  subscriber record and, unless Google Drive is still connected in Cueprise™,
+  asks Google to remove our access. You can also remove it at any time on
+  [Google's permissions page](https://security.google.com/settings/security/permissions).
+  Cueprise™ then deletes the same data within **7 days**. Google removes
+  access for the whole Google account, so Google Ads connected with the same
+  account stops too, whichever way you do it. Removing access on Google's page
+  also stops Google Drive. A published video stays on YouTube until it is
+  deleted there.
+
+Our use of information received from Google APIs follows the
+[Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy),
+including its Limited Use requirements.
 
 #### TikTok
 
