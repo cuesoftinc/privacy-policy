@@ -120,12 +120,14 @@ those relationships alongside this policy.
 
 ## Who is responsible for your data
 
-| Where                                             | Controller       | Processor                                                                 |
-| ------------------------------------------------- | ---------------- | ------------------------------------------------------------------------- |
-| Our websites, forms, applications and accounts    | Cuesoft, jointly | The providers we name on [processors and platforms](handling/processors/) |
-| Licensed Cueprise™ platform (Licensee data)       | The Licensee     | Cuesoft                                                                   |
-| Licensed Cuelearn™ platform (Institution data)    | The Institution  | Cuesoft                                                                   |
-| Cueprise™ relationship data and service telemetry | Cuesoft          | The providers we name on [processors and platforms](handling/processors/) |
+| Where                                             | Controller          | Processor                                                                 |
+| ------------------------------------------------- | ------------------- | ------------------------------------------------------------------------- |
+| Our websites, forms, applications and accounts    | Cuesoft, jointly    | The providers we name on [processors and platforms](handling/processors/) |
+| Licensed Cueprise™ platform (Licensee data)       | The Licensee        | Cuesoft                                                                   |
+| Licensed Cuelearn™ platform (Institution data)    | The Institution     | Cuesoft                                                                   |
+| MinePro™ accounts and sign-in                     | MinePro Energy Inc. | Cuesoft                                                                   |
+| MinePro™ company records                          | The company         | MinePro Energy Inc., with Cuesoft as its sub-processor                    |
+| Cueprise™ relationship data and service telemetry | Cuesoft             | The providers we name on [processors and platforms](handling/processors/) |
 
 Where we are the processor, the controller answers requests about that data
 and we help it do so: see [your rights](rights/your-rights/). Where a signed
