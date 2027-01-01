@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Effective date: 30 December 2026**
+**Effective date: 1 January 2027**
 
 This policy explains what personal data the Cuesoft websites collect, why,
 and the rights you have over it, under Nigerian, EU/UK and US law.
@@ -64,6 +64,8 @@ those relationships alongside this policy.
   your statements, only with your consent, and [Upstat](upstat/) for
   monitoring and the cookieless visit counts it keeps for the sites that use
   it.
+- **MinePro™** has its own notice: [MinePro™](minepro/) for mineral titles,
+  applications and renewals.
 - Our AI assistant (Ace) processes what you type to it in order to answer;
   don’t type sensitive personal information into a chat box. Where we keep a
   conversation, we delete it on a schedule, and you can ask for yours to be
@@ -109,6 +111,7 @@ those relationships alongside this policy.
 | [Expendit Privacy Notice](expendit/)                                                       | Our income, expense and tax app: your books, imported statements and AI processing.                                                                                                                                                                               |
 | [Upstat Privacy Notice](upstat/)                                                           | Our monitoring and status service: account data, and the cookieless events it keeps for the sites that use it.                                                                                                                                                    |
 | [Cuelearn™ Privacy Notice](cuelearn/)                                                      | Our learning platform for institutions: demo requests on the marketing site, and the licensed platform.                                                                                                                                                           |
+| [MinePro™ Privacy Notice](minepro/)                                                        | Mineral titles, applications and renewals: accounts, company records and papers.                                                                                                                                                                                  |
 | [Handling](handling/processors/)                                                           | Processors and platforms, international transfers, retention, security and breach notification.                                                                                                                                                                   |
 | [Rights](rights/your-rights/)                                                              | Your rights and how to exercise them, and children.                                                                                                                                                                                                               |
 | [Jurisdictions](jurisdictions/eu-uk/)                                                      | The detail per regime: Nigeria, EU/EEA and UK, United States.                                                                                                                                                                                                     |
