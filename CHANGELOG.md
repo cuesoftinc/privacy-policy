@@ -15,6 +15,7 @@ Releases before 1.1.0 predate this file.
   effective 29 December 2026.
 - Cueprise notice names Mono among the providers.
 - CueTA page says when an unpaid enrolment ends.
+- MinePro privacy notice; effective 1 January 2027.
 
 ### Changed
 

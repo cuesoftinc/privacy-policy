@@ -81,10 +81,10 @@ use GitHub’s **Security, Report a vulnerability** flow, or email
 Do not include production credentials or personal data. We aim to acknowledge
 reports within three business days.
 
-To report a vulnerability in Apparule, Expendit, Upstat or the Cuelearn™ and
-Cueprise™ platforms, email `security@cuesoft.io` with the subject
+To report a vulnerability in Apparule, Expendit, Upstat, MinePro™ or the
+Cuelearn™ and Cueprise™ platforms, email `security@cuesoft.io` with the subject
 `Security vulnerability:` followed by the name of the part (`apparule`,
-`expendit`, `upstat`, `cuelearn`, `cuelearn-client`, `cueprise` or
+`expendit`, `upstat`, `minepro`, `cuelearn`, `cuelearn-client`, `cueprise` or
 `cueprise-client`). Where that part’s repository offers GitHub’s **Security,
 Report a vulnerability** flow, you can use it instead. Do not include
 production credentials or personal data. We aim to acknowledge reports within

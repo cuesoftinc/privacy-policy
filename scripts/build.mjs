@@ -45,7 +45,7 @@ const OUT = path.join(ROOT, '_site');
 const SITE = process.env.SITE_TITLE || 'Cuesoft Privacy Policy';
 const DESCRIPTION =
   process.env.SITE_DESCRIPTION ||
-  'What each Cuesoft website collects, why, and your rights under Nigerian, EU/UK and US law, plus the Privacy Notices for Cueprise™, Apparule, Expendit, Upstat and Cuelearn™.';
+  'What each Cuesoft website collects, why, and your rights under Nigerian, EU/UK and US law, plus the Privacy Notices for Cueprise™, Apparule, Expendit, Upstat, MinePro™ and Cuelearn™.';
 // The site's Firebase web app measurementId (G-XXXXXXXXXX). Empty or malformed ships no banner and no GA code.
 const GA_MEASUREMENT_ID = '';
 // Sections in reading order; anything not listed sorts after, alphabetically.
@@ -55,6 +55,7 @@ const SECTION_ORDER = [
   'apparule',
   'expendit',
   'upstat',
+  'minepro',
   'cuelearn',
   'handling',
   'rights',

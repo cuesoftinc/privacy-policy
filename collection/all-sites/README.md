@@ -2,7 +2,8 @@
 
 The following applies to **cuesoft.io**, **cueta.cuesoft.io**,
 **cuelabs.cuesoft.io**, **cuehire.cuesoft.io**, **cueprise.cuesoft.io**,
-**storefront.cuesoft.io** and **cuelearn.cuesoft.io** alike. The cookieless
+**storefront.cuesoft.io**, **cuelearn.cuesoft.io** and
+**minepro.cuesoft.io** alike. The cookieless
 analytics, monitoring and advertising tags sections below also cover
 [clients.cuesoft.io](../clients/) and [account.cuesoft.io](../account/).
 
@@ -28,7 +29,7 @@ are.
 
 ## Performance and error monitoring
 
-Every website loads **Datadog**’s browser monitoring: the seven above,
+Every website loads **Datadog**’s browser monitoring: those above,
 [clients.cuesoft.io](../clients/) and [account.cuesoft.io](../account/). It is operational
 telemetry, so it does not wait for the consent banner, and declining the
 banner does not stop it: it measures how quickly a page loads and records
@@ -41,6 +42,7 @@ data is kept and the legal basis:
 [Cueprise™](../../cueprise/#performance-and-error-monitoring),
 [Storefront™](../storefront/#performance-and-error-monitoring),
 [Cuelearn™](../../cuelearn/#performance-and-error-monitoring),
+[MinePro™](../../minepro/#performance-and-error-monitoring),
 [cuesoft.io](../cuesoft/#performance-and-error-monitoring),
 [Client Work](../clients/#performance-and-error-monitoring) and
 [account.cuesoft.io](../account/#performance-and-error-monitoring).
@@ -130,6 +132,7 @@ say: each site’s own page has the detail.
 | Google sign-in storage on account.cuesoft.io                                          | A random one-use code and the return address, held in your browser’s session storage.                                                                                                                                      | Only during Google sign-in. The site deletes both when you come back.                                                                           |
 | `cueprise_session` cookie on [cuelabs.cuesoft.io](../cuelabs/)                        | The session cookie that Cuesoft’s back end sets for the signed-in [CueLABS™](../cuelabs/) portal. It can be read only by the server, not by scripts on the page.                                                           | While you are signed in to that portal.                                                                                                         |
 | Session cookies for Apparule, Expendit and Upstat                                     | A cookie that scripts on the page cannot read, which keeps you signed in. Upstat also sets two short-lived cookies used only during sign-in. Upstat sets nothing on the device of a person who visits a site that uses it. | Up to 24 hours. The two Upstat sign-in cookies last 10 minutes and 5 minutes.                                                                   |
+| Sign-in on [MinePro™](../../minepro/#your-account)                                    | MinePro™’s session cookie, which scripts on the page cannot read, and a cookie used only during Google sign-in.                                                                                                            | The session cookie lasts 8 hours, the Google sign-in cookie 10 minutes.                                                                         |
 | Sign-in on the Cueprise™ and Cuelearn™ platforms                                      | The session each platform keeps for a signed-in user: see the [Cueprise™](../../cueprise/) and [Cuelearn™](../../cuelearn/#the-cuelearn-platform) notices.                                                                 | While you are signed in.                                                                                                                        |
 | Ace conversation                                                                      | What you type to [Ace](#ace-the-assistant) lives in your browser session.                                                                                                                                                  | Until the session ends.                                                                                                                         |
 | Open and click records in our emails                                                  | Not a cookie: images and links in the [acknowledgement email](#form-acknowledgement-email) that tell Brevo when you open it and click.                                                                                     | Block remote images in your mail client to prevent the open measurement.                                                                        |
