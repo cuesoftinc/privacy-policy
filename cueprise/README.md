@@ -399,8 +399,8 @@ processing chain:
 
 | Provider                          | Role in the platform                                                   | Personal data it touches                                                                                                                                                                                                                                                                                                   |
 | --------------------------------- | ---------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Google Cloud                      | Hosting, file storage, staff sign-in                                   | Everything the deployment stores; for sign-in, the staff member’s Google profile                                                                                                                                                                                                                                           |
-| Aiven                             | Running the database and the cache                                     | Everything the deployment stores                                                                                                                                                                                                                                                                                           |
+| Google Cloud                      | Hosting, database, file storage, staff sign-in                         | Everything the deployment stores; for sign-in, the staff member’s Google profile                                                                                                                                                                                                                                           |
+| Aiven                             | Database backups from before our move, until they expire               | What the deployment stored at the time of those backups                                                                                                                                                                                                                                                                    |
 | Paystack                          | Online payments and bank account verification                          | From the platform: payer email, amount, order reference. On Paystack’s own hosted page, the shopper additionally enters card or other payment details, which never enter Cueprise™ and are handled under Paystack’s own policy. For bank account verification, the bank and account number, with the account name returned |
 | Brevo                             | Transactional email                                                    | Recipient name and email                                                                                                                                                                                                                                                                                                   |
 | Meta (WhatsApp Business Platform) | One-time login codes and staff invitations by WhatsApp                 | Recipient phone number and the message body: the one-time code being delivered, or the invitation’s details                                                                                                                                                                                                                |
@@ -511,10 +511,8 @@ the licensee’s country. Cuesoft transfers licensee data only as the
 licensee instructs, under the transfer terms of the licensing agreement and
 the safeguards on the [transfers page](../handling/transfers/#cueprise).
 
-Default deployments run on Google Cloud in the us-central1 region (Iowa,
-United States), and their files are kept there, in Cloud Storage. Where the
-deployment’s database and cache are run by Aiven, they are in DigitalOcean’s
-San Francisco region, United States.
+Default deployments run on Google Cloud in the United States, and their
+database and files are kept there.
 
 ### Changes to sub-processors
 

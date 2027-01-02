@@ -43,11 +43,9 @@ lawful handling if something goes wrong: see
   [processors](../processors/) processes data only on our instructions under
   its data processing agreement.
 - **Data is encrypted at rest.** Google Cloud encrypts the data we hold there
-  at rest by default. The databases Aiven runs for us are encrypted at rest,
-  and so are their backups.
-- **Backups.** Aiven takes automatic backups of the databases it runs for us.
-  A file deleted from Google Cloud Storage is kept for 7 more days, then
-  removed for good.
+  at rest by default, our databases and their backups included.
+- **Backups.** Our databases are backed up automatically. A file deleted from
+  Google Cloud Storage is kept for 7 more days, then removed for good.
 
 ## What you can do
 
