@@ -1,16 +1,16 @@
 # MinePro™ Privacy Notice
 
-**Effective date: 1 January 2027**
+**Effective date: 2 January 2027**
 
 This notice covers **MinePro™** at **minepro.cuesoft.io** and **app-minepro.cuesoft.io**: the public website, and the pages behind the sign-in, called "the app" here, where companies keep their mineral titles, prepare applications and follow renewals. It goes with our [privacy policy](../).
 
-| Data                                                                                              | Controller          | Processor                                              |
-| ------------------------------------------------------------------------------------------------- | ------------------- | ------------------------------------------------------ |
-| A company’s records in MinePro: titles, holders, applicants, applications, papers, payments noted | The company         | MinePro Energy Inc., with Cuesoft as its sub-processor |
-| Accounts and sign-in                                                                              | MinePro Energy Inc. | Cuesoft                                                |
-| Security records, monitoring, and visits to the website                                           | Cuesoft             |                                                        |
+| Data                                                                                              | Controller             | Processor                                                 |
+| ------------------------------------------------------------------------------------------------- | ---------------------- | --------------------------------------------------------- |
+| A company’s records in MinePro: titles, holders, applicants, applications, papers, payments noted | The company            | MinePro and Energy Ltd, with Cuesoft as its sub-processor |
+| Accounts and sign-in                                                                              | MinePro and Energy Ltd | Cuesoft                                                   |
+| Security records, monitoring, and visits to the website                                           | Cuesoft                |                                                           |
 
-Your company’s agreement is with **MinePro Energy Inc.**, a joint venture of Cuesoft. Its team reviews and files. Cuesoft builds and runs the software for it and keeps it secure.
+Your company’s agreement is with **MinePro and Energy Ltd**, our joint venture partner. Its team reviews and files. Cuesoft builds and runs the software for it and keeps it secure.
 
 ## Visiting the Website
 
@@ -21,7 +21,7 @@ The public pages have no form and ask you for nothing. The filing date tool work
 - **By invitation.** A company or the MinePro review team invites you. We keep your name, email, phone number if you add one, role, company, and who invited you.
 - **Signing in.** You sign in with a code sent by email, with Google, or with a passkey. From Google we use and keep your email address only. Of a passkey we keep the public key and the name you give it, never your fingerprint or face. A code works for 10 minutes, a session for 8 hours.
 - **To protect sign-in** we count attempts by IP address.
-- **Legal basis:** the legitimate interest in giving you access under your company’s agreement with MinePro Energy Inc. and in keeping accounts secure (GDPR Art. 6(1)(f)); where you signed that agreement yourself, performing it (Art. 6(1)(b)); and the equivalent under the NDPA.
+- **Legal basis:** the legitimate interest in giving you access under your company’s agreement with MinePro and Energy Ltd and in keeping accounts secure (GDPR Art. 6(1)(f)); where you signed that agreement yourself, performing it (Art. 6(1)(b)); and the equivalent under the NDPA.
 
 ## What a Company Keeps in MinePro
 
@@ -36,7 +36,7 @@ The company decides what it enters and has a lawful basis for it. Enter other pe
 
 ## If You Never Signed Up
 
-A company may have entered you as a holder, an applicant or a director. Ask that company first: it decides about its records. You can also write to [hello@cuesoft.io](mailto:hello@cuesoft.io): we pass your request to the company and to MinePro Energy Inc., and help them answer it. The same goes if you no longer want reminders.
+A company may have entered you as a holder, an applicant or a director. Ask that company first: it decides about its records. You can also write to [hello@cuesoft.io](mailto:hello@cuesoft.io): we pass your request to the company and to MinePro and Energy Ltd, and help them answer it. The same goes if you no longer want reminders.
 
 ## AI in MinePro
 
@@ -47,17 +47,17 @@ A company may have entered you as a holder, an applicant or a director. Ask that
 
 ## Who Receives Your Data
 
-| Provider                               | What for                                                                                                                       |
-| -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
-| MinePro Energy Inc., our joint venture | Your company’s agreement is with it. Its team reviews titles, papers and applications, and files them for your company         |
-| Google Cloud                           | Running MinePro, its database and files; sign-in with Google; AI                                                               |
-| Anthropic                              | AI, as above                                                                                                                   |
-| Brevo                                  | Sending emails: address, name and the message                                                                                  |
-| Cloudflare                             | Delivery and security of the website and the app, and cookieless counts of visits and page speed                               |
-| Datadog                                | Monitoring of errors and speed                                                                                                 |
-| Esri                                   | Map pictures at app-minepro.cuesoft.io: your browser asks Esri for them, so Esri sees your IP address and the area you look at |
+| Provider                                          | What for                                                                                                                       |
+| ------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| MinePro and Energy Ltd, our joint venture partner | Your company’s agreement is with it. Its team reviews titles, papers and applications, and files them for your company         |
+| Google Cloud                                      | Running MinePro, its database and files; sign-in with Google; AI                                                               |
+| Anthropic                                         | AI, as above                                                                                                                   |
+| Brevo                                             | Sending emails: address, name and the message                                                                                  |
+| Cloudflare                                        | Delivery and security of the website and the app, and cookieless counts of visits and page speed                               |
+| Datadog                                           | Monitoring of errors and speed                                                                                                 |
+| Esri                                              | Map pictures at app-minepro.cuesoft.io: your browser asks Esri for them, so Esri sees your IP address and the area you look at |
 
-Inside MinePro, people of your company see its records as their role allows, the MinePro review team, employed by MinePro Energy Inc., sees what it needs to review and file, a reviewer who was given access sees the applications shared with them, and an auditor can read the company’s records. Applications go to the Mining Cadastre Office when you ask us to file them. We do not sell personal data, and MinePro carries no advertising tags.
+Inside MinePro, people of your company see its records as their role allows, the MinePro review team, employed by MinePro and Energy Ltd, sees what it needs to review and file, a reviewer who was given access sees the applications shared with them, and an auditor can read the company’s records. Applications go to the Mining Cadastre Office when you ask us to file them. We do not sell personal data, and MinePro carries no advertising tags.
 
 ## How Long We Keep It
 

@@ -19,6 +19,7 @@ Releases before 1.1.0 predate this file.
 
 ### Changed
 
+- The company name in the MinePro notice is corrected; effective 2 January 2027.
 - Retention wording for applications and enquiries updated.
 - Cuelearn voice wording updated on the notice and country pages.
 - Paystack is in the transfer table; security page updated; effective
