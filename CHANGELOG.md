@@ -20,6 +20,10 @@ Releases before 1.1.0 predate this file.
 ### Changed
 
 - The company name in the MinePro notice is corrected; effective 2 January 2027.
+- MinePro notice names the company that runs the software and says where the data
+  is held; effective 2 January 2027.
+- International transfers page: changed the wording on transfers between our two
+  companies.
 - Retention wording for applications and enquiries updated.
 - Cuelearn voice wording updated on the notice and country pages.
 - Paystack is in the transfer table; security page updated; effective

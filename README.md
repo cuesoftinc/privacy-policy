@@ -125,8 +125,8 @@ those relationships alongside this policy.
 | Our websites, forms, applications and accounts    | Cuesoft, jointly       | The providers we name on [processors and platforms](handling/processors/) |
 | Licensed Cueprise™ platform (Licensee data)       | The Licensee           | Cuesoft                                                                   |
 | Licensed Cuelearn™ platform (Institution data)    | The Institution        | Cuesoft                                                                   |
-| MinePro™ accounts and sign-in                     | MinePro and Energy Ltd | Cuesoft                                                                   |
-| MinePro™ company records                          | The company            | MinePro and Energy Ltd, with Cuesoft as its sub-processor                 |
+| MinePro™ accounts and sign-in                     | MinePro and Energy Ltd | Cuesoft Nigeria Limited |
+| MinePro™ company records                          | The company            | MinePro and Energy Ltd, with Cuesoft Nigeria Limited as its sub-processor |
 | Cueprise™ relationship data and service telemetry | Cuesoft                | The providers we name on [processors and platforms](handling/processors/) |
 
 Where we are the processor, the controller answers requests about that data
