@@ -1,6 +1,6 @@
 # Apparule Privacy Notice
 
-**Effective date: 10 December 2026**
+**Effective date: 2 January 2027**
 
 This notice covers **Apparule**: the web app at **apparule.cuesoft.io** and
 the Apparule mobile app, a social app for fashion where you follow
@@ -310,9 +310,9 @@ may [object](../rights/your-rights/).
 
 ## Where Your Data Is Held
 
-Apparule’s services and files run on **Google Cloud** in the United States
-(Iowa, with the web app served from Virginia), and its databases are run
-for us by **Aiven** in DigitalOcean’s San Francisco region. See
+Apparule’s services, files and databases run on **Google Cloud** in the
+United States. One step, working out how a garment hangs in 3D, runs on
+Google Cloud in the Netherlands. See
 [processors and platforms](../handling/processors/) and
 [international transfers](../handling/transfers/).
 

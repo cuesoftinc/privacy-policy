@@ -20,6 +20,13 @@ Releases before 1.1.0 predate this file.
 ### Changed
 
 - The company name in the MinePro notice is corrected; effective 2 January 2027.
+- MinePro notice names the company that runs the software and says where the data
+  is held; effective 2 January 2027.
+- International transfers page: changed the wording on transfers between our two
+  companies.
+- Databases run on Google Cloud: the host, place and backup wording is updated on
+  the Apparule, Cuelearn, Cueprise, Expendit and Upstat notices and the
+  processors, retention and security pages; effective 2 January 2027.
 - Retention wording for applications and enquiries updated.
 - Cuelearn voice wording updated on the notice and country pages.
 - Paystack is in the transfer table; security page updated; effective

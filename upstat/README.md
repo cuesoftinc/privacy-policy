@@ -1,6 +1,6 @@
 # Upstat Privacy Notice
 
-**Effective date: 22 November 2026**
+**Effective date: 2 January 2027**
 
 This notice covers **Upstat** at **upstat.cuesoft.io**: the service that
 checks whether your sites and services are up, alerts you when they are
@@ -118,9 +118,9 @@ not identify you.
 
 Upstat uses these providers, each on our instructions and listed on
 [processors and platforms](../handling/processors/): Google Cloud (running
-the service), ClickHouse Cloud (events and check data), Aiven (the other
-databases), Brevo (alert emails), Google’s Vertex AI and Groq (incident
-summaries, with no personal data) and Datadog (monitoring of our own logs).
+the service and its databases), ClickHouse Cloud (events and check data),
+Brevo (alert emails), Google’s Vertex AI and Groq (incident summaries, with
+no personal data) and Datadog (monitoring of our own logs).
 Those processors may change: [processors and platforms](../handling/processors/)
 is kept current.
 
@@ -138,9 +138,8 @@ on our instructions. Upstat’s own service logs are kept for no more than
 
 ## Where Your Data Is Held
 
-Upstat runs on **Google Cloud** in Iowa, United States, its event data is
-held in **ClickHouse Cloud** in the same region, and its other databases
-are run for us by **Aiven** in DigitalOcean’s San Francisco region. See
+Upstat’s services and databases run on **Google Cloud**, and its event and
+check data is held in **ClickHouse Cloud**, both in the United States. See
 [processors and platforms](../handling/processors/) and
 [international transfers](../handling/transfers/).
 

@@ -4,13 +4,13 @@
 
 This notice covers **MinePro™** at **minepro.cuesoft.io** and **app-minepro.cuesoft.io**: the public website, and the pages behind the sign-in, called "the app" here, where companies keep their mineral titles, prepare applications and follow renewals. It goes with our [privacy policy](../).
 
-| Data                                                                                              | Controller             | Processor                                                 |
-| ------------------------------------------------------------------------------------------------- | ---------------------- | --------------------------------------------------------- |
-| A company’s records in MinePro: titles, holders, applicants, applications, papers, payments noted | The company            | MinePro and Energy Ltd, with Cuesoft as its sub-processor |
-| Accounts and sign-in                                                                              | MinePro and Energy Ltd | Cuesoft                                                   |
-| Security records, monitoring, and visits to the website                                           | Cuesoft                |                                                           |
+| Data                                                                                              | Controller             | Processor                                                                 |
+| ------------------------------------------------------------------------------------------------- | ---------------------- | ------------------------------------------------------------------------- |
+| A company’s records in MinePro: titles, holders, applicants, applications, papers, payments noted | The company            | MinePro and Energy Ltd, with Cuesoft Nigeria Limited as its sub-processor |
+| Accounts and sign-in                                                                              | MinePro and Energy Ltd | Cuesoft Nigeria Limited                                                   |
+| Security records, monitoring, and visits to the website                                           | Cuesoft                |                                                                           |
 
-Your company’s agreement is with **MinePro and Energy Ltd**, our joint venture partner. Its team reviews and files. Cuesoft builds and runs the software for it and keeps it secure.
+Your company’s agreement is with **MinePro and Energy Ltd**, a Nigerian company and our joint venture partner. Its team reviews and files. Cuesoft Nigeria Limited builds and runs the software for it and keeps it secure.
 
 ## Visiting the Website
 
@@ -69,7 +69,7 @@ Inside MinePro, people of your company see its records as their role allows, the
 
 ## Where It Is Held, Your Rights, Contact
 
-Files and the database are held in the United States. AI requests may be handled in other countries. Both are under the safeguards on the [transfers page](../handling/transfers/). Your rights and how to use them are on [your rights](../rights/your-rights/). You may complain to your authority at any time: see [Nigeria](../jurisdictions/nigeria/#complaints) and [EU and UK](../jurisdictions/eu-uk/#complaints). MinePro is for people 18 and older. Contact: [hello@cuesoft.io](mailto:hello@cuesoft.io).
+Files and the database are held in the United States, so this data leaves Nigeria. AI requests and emails may be handled in other countries. Both are under the safeguards on the [transfers page](../handling/transfers/). Your rights and how to use them are on [your rights](../rights/your-rights/). You may complain to your authority at any time: see [Nigeria](../jurisdictions/nigeria/#complaints) and [EU and UK](../jurisdictions/eu-uk/#complaints). MinePro is for people 18 and older. Contact: [hello@cuesoft.io](mailto:hello@cuesoft.io).
 
 ## Performance and error monitoring
 

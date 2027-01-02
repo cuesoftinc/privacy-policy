@@ -368,8 +368,8 @@ processing chain:
 
 | Provider                           | Role in the platform                                              | Personal data it touches                                                           |
 | ---------------------------------- | ----------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
-| Google Cloud                       | Hosting, file storage and rendering lesson videos                 | Everything the platform stores                                                     |
-| Aiven                              | Running the database and the cache                                | Everything the platform stores                                                     |
+| Google Cloud                       | Hosting, database, file storage and rendering lesson videos       | Everything the platform stores                                                     |
+| Aiven                              | Database backups from before our move, until they expire          | What the platform stored at the time of those backups                              |
 | Google (Gemini, through Vertex AI) | AI-drafted lessons, quizzes and marking, voice-overs and Ace      | The prompt, and the course content or learner answers the feature needs            |
 | Anthropic                          | Answering a text request when Vertex AI is busy or unavailable    | The prompt, and the course content, learner answers or files the request carries   |
 | Google (Meet and Calendar)         | Live classes and invigilated exams, and their invitations         | Invitees' email addresses, and the live video and audio of the people in a session |
@@ -425,10 +425,8 @@ Institution or the learner is. Where they do, the safeguards on the
 [transfers page](../handling/transfers/) apply, and each licensing
 agreement states any further commitment the Institution needs.
 
-The platform runs on Google Cloud in the us-central1 region (Iowa, United
-States), and its files are kept there, in Cloud Storage. Its database and
-cache are run for us by Aiven, in DigitalOcean’s San Francisco region,
-United States.
+The platform runs on Google Cloud in the United States, and its database and
+files are kept there.
 
 ### Children
 
@@ -477,9 +475,8 @@ No timer deletes an Institution’s data when its licence ends or expires. An
 expired licence stops sign-in and the use of licensed modules, and Cuesoft
 deletes the data once the 90 days for an export have passed. A file that is
 deleted is kept in storage for 7 more days, then removed for good. The
-database is backed up automatically by its provider, which keeps a single
-backup for disaster recovery, so deleted data stays in it only until the
-next backup replaces it.
+database is backed up automatically, so deleted data stays in the backups
+until those are deleted in turn.
 
 ## Contact
 

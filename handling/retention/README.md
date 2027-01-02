@@ -43,9 +43,8 @@ export of its data within **90 days**, and the data is then deleted, unless
 the agreement says otherwise. No timer deletes it: an expired licence stops
 sign-in and the use of licensed modules, and Cuesoft deletes the data once
 the 90 days have passed. A file that is deleted is kept in storage for 7
-more days, then removed for good. The database is backed up automatically by
-its provider, which keeps a single backup for disaster recovery, so deleted
-data stays in it only until the next backup replaces it.
+more days, then removed for good. The database is backed up automatically,
+so deleted data stays in the backups until those are deleted in turn.
 
 Cuelearn™ does not record live sessions or invigilated exams. It creates
 each session as a Google Meet and turns on no recording or transcript. A

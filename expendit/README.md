@@ -1,6 +1,6 @@
 # Expendit Privacy Notice
 
-**Effective date: 22 November 2026**
+**Effective date: 2 January 2027**
 
 This notice covers **Expendit** at **expendit.cuesoft.io**: the app where
 you record income and expenses, import bank statements and receipts, and
@@ -144,10 +144,9 @@ outcome, never the contents of your books. They are kept for no more than
 
 ## Where Your Data Is Held
 
-Expendit’s services and files run on **Google Cloud** in Iowa, United
-States, and its databases are run for us by **Aiven** in DigitalOcean’s
-San Francisco region. See [processors and platforms](../handling/processors/)
-and [international transfers](../handling/transfers/).
+Expendit’s services, files and databases run on **Google Cloud** in the
+United States. See [processors and platforms](../handling/processors/) and
+[international transfers](../handling/transfers/).
 
 ## On Your Device
 
