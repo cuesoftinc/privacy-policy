@@ -10,11 +10,12 @@ rely on:
 
 1. the **EU Standard Contractual Clauses** (with the **UK Addendum** or
    **IDTA** where the UK GDPR applies) incorporated into our processors’
-   data processing agreements;
+   data processing agreements; and
 2. the **EU-US Data Privacy Framework**, where a processor is certified
-   under it; and
-3. for transfers between Cuesoft Inc. and Cuesoft Nigeria Limited, our
-   intra-group arrangement applying the same safeguards.
+   under it.
+
+Cuesoft Inc. and Cuesoft Nigeria Limited are both responsible for your data
+and both follow this policy, wherever the data is handled.
 
 The advertising platforms are the exception, and deliberately so. Google
 Ads, Meta, LinkedIn and X receive data as **independent businesses under
@@ -95,7 +96,6 @@ Institution instructs and under the safeguards on this page.
 | EU Standard Contractual Clauses, with the UK Addendum or IDTA                   | A processor receives EU/EEA or UK data under its data processing agreement | [EU/EEA and UK data](#eueea-and-uk-data) above                                             |
 | EU-US Data Privacy Framework adequacy decision (Art. 45)                        | The recipient is certified and the transfer is inside its certification    | [EU/EEA and UK data](#eueea-and-uk-data) above                                             |
 | UK data bridge and the UK Extension                                             | The UK GDPR applies and the recipient participates in the UK Extension     | [EU/EEA and UK data](#eueea-and-uk-data) above                                             |
-| Intra-group arrangement                                                         | Between Cuesoft Inc. and Cuesoft Nigeria Limited                           | [EU/EEA and UK data](#eueea-and-uk-data) above                                             |
 | Your explicit consent (Art. 49(1)(a))                                           | An advertising platform that is not certified, and only where you opted in | [EU/EEA and UK data](#eueea-and-uk-data) above                                             |
 | NDPA adequacy and safeguard provisions, and the NDPC’s implementing instruments | The NDPA applies to a transfer out of Nigeria                              | [Nigerian data](#nigerian-data) above and the [Nigeria page](../../jurisdictions/nigeria/) |
 
@@ -105,10 +105,9 @@ Where the NDPA applies, we send personal data out of Nigeria only on a basis
 the Act sets, and we record the basis for each recipient, as s. 41(2)
 requires:
 
-1. **Contractual clauses.** Our processors, and Cuesoft Inc. under our
-   intra-group arrangement, are bound by contractual clauses that protect
-   your data in ways substantially similar to the NDPA (s. 41(1)(a) and
-   s. 42). This covers every processor on
+1. **Contractual clauses.** Our processors are bound by contractual clauses
+   that protect your data in ways substantially similar to the NDPA
+   (s. 41(1)(a) and s. 42). This covers every processor on
    [processors and platforms](../processors/).
 2. **A contract with you.** Some transfers are needed to perform a contract
    you are party to, or to take steps you asked for before one, such as
