@@ -1,6 +1,6 @@
 # Expendit Privacy Notice
 
-**Effective date: 22 November 2026**
+**Effective date: 2 January 2027**
 
 This notice covers **Expendit** at **expendit.cuesoft.io**: the app where
 you record income and expenses, import bank statements and receipts, and

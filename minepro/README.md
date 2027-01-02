@@ -4,11 +4,11 @@
 
 This notice covers **MinePro™** at **minepro.cuesoft.io** and **app-minepro.cuesoft.io**: the public website, and the pages behind the sign-in, called "the app" here, where companies keep their mineral titles, prepare applications and follow renewals. It goes with our [privacy policy](../).
 
-| Data                                                                                              | Controller             | Processor                                                 |
-| ------------------------------------------------------------------------------------------------- | ---------------------- | --------------------------------------------------------- |
+| Data                                                                                              | Controller             | Processor                                                                 |
+| ------------------------------------------------------------------------------------------------- | ---------------------- | ------------------------------------------------------------------------- |
 | A company’s records in MinePro: titles, holders, applicants, applications, papers, payments noted | The company            | MinePro and Energy Ltd, with Cuesoft Nigeria Limited as its sub-processor |
-| Accounts and sign-in                                                                              | MinePro and Energy Ltd | Cuesoft Nigeria Limited |
-| Security records, monitoring, and visits to the website                                           | Cuesoft                |                                                           |
+| Accounts and sign-in                                                                              | MinePro and Energy Ltd | Cuesoft Nigeria Limited                                                   |
+| Security records, monitoring, and visits to the website                                           | Cuesoft                |                                                                           |
 
 Your company’s agreement is with **MinePro and Energy Ltd**, a Nigerian company and our joint venture partner. Its team reviews and files. Cuesoft Nigeria Limited builds and runs the software for it and keeps it secure.
 

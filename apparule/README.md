@@ -1,6 +1,6 @@
 # Apparule Privacy Notice
 
-**Effective date: 10 December 2026**
+**Effective date: 2 January 2027**
 
 This notice covers **Apparule**: the web app at **apparule.cuesoft.io** and
 the Apparule mobile app, a social app for fashion where you follow

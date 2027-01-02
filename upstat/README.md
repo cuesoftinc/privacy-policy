@@ -1,6 +1,6 @@
 # Upstat Privacy Notice
 
-**Effective date: 22 November 2026**
+**Effective date: 2 January 2027**
 
 This notice covers **Upstat** at **upstat.cuesoft.io**: the service that
 checks whether your sites and services are up, alerts you when they are

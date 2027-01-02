@@ -1,6 +1,6 @@
 # Cueprise™ Privacy Notice
 
-**Effective date: 30 December 2026**
+**Effective date: 2 January 2027**
 
 This notice covers **Cueprise™** in both the places you meet it: the
 website at **cueprise.cuesoft.io**, where you can read about the product and
