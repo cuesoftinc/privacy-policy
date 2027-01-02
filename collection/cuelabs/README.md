@@ -12,9 +12,7 @@
 - **Why:** to assess and process internship applications.
 - **Where:** the application, with your CV, is saved first in Cuesoft’s own
   back end (the Cueprise™ service that runs the applicant portal below),
-  which is the record of your application. Applications sent before
-  November 2026 may also be held in Airtable, where form records were kept
-  until then.
+  which is the record of your application.
 - **Legal basis:** steps at your request prior to a contract
   (GDPR Art. 6(1)(b)).
 - **Confirmation:** we email you a receipt with your CV attached, copied
@@ -220,9 +218,7 @@ rights.
 ## Who receives it, where it goes and how long it stays
 
 - **Who receives it:** the Cuesoft back end that runs the portal and holds your
-  application; Airtable, which holds applications sent before November 2026;
-  Brevo, which sends the
-  confirmation; Cloudflare, which tells us your country; and the Cuesoft
+  application; Brevo, which sends the confirmation; Cloudflare, which tells us your country; and the Cuesoft
   staff who assess applications and run the programme. Google Docs or
   DocuSign receives what you do on the contract link we email you, under its
   own policy, and Discord receives what you share in the community under its
@@ -251,8 +247,7 @@ consent and complaint. To use one, email
 [hello@cuesoft.io](mailto:hello@cuesoft.io) and say that it is about CueLABS™.
 Either Cuesoft entity can act on it, and we reply within one month: see
 [how to exercise them](../../rights/your-rights/#how-to-exercise-them). A
-request reaches both the record in our back end and any earlier copy in
-Airtable.
+request reaches the record in our back end.
 
 - **Without writing to us:** sign in to your Cuesoft account, where the
   [Privacy & Data page](../account/#your-privacy-settings) lets you download

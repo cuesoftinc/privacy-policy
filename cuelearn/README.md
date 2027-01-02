@@ -17,9 +17,7 @@ canvas.cuesoft.io.
   asked for on the form, and stored as the country name, not the address
   itself.
 - **Why:** to reply to your request and arrange the demo.
-- **Where:** records are stored as leads on the Cuesoft platform. Requests
-  sent before November 2026 may also be held in Airtable, where form records
-  were kept until then.
+- **Where:** records are stored as leads on the Cuesoft platform.
 - **Legal basis:** our legitimate interest in responding to the business
   enquiry you sent us (GDPR Art. 6(1)(f)), and the equivalent
   legitimate-interest basis under the NDPA; you may

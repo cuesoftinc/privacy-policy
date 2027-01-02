@@ -35,13 +35,12 @@ our own: we assess it, contain it and notify as above.
 
 Each processor’s own data processing terms set the period within which it
 must tell us of a breach. Most say “without undue delay” or “promptly” and
-no more. Five name a limit in hours:
+no more. Four name a limit in hours:
 
 | Processor                                         | Period it owes us                                                                    |
 | ------------------------------------------------- | ------------------------------------------------------------------------------------ |
 | Anthropic                                         | Without undue delay, and in any event within 48 hours                                |
 | Certifier                                         | Immediately, and no later than 36 hours after it learns of the breach                |
-| Airtable                                          | Without undue delay, and no later than 72 hours after it substantiates the breach    |
 | Cloudinary                                        | Without undue delay, and in any event within 72 hours                                |
 | Paystack                                          | Without undue delay, and no later than 72 hours after it becomes aware of the breach |
 | Cloudflare                                        | Without undue delay                                                                  |

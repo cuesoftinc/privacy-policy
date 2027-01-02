@@ -19,6 +19,7 @@ Releases before 1.1.0 predate this file.
 
 ### Changed
 
+- Website enquiries and applications are kept on our own platform only: one provider fewer.
 - The company name in the MinePro notice is corrected; effective 2 January 2027.
 - MinePro notice names the company that runs the software and says where the data
   is held; effective 2 January 2027.
