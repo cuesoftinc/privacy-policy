@@ -24,9 +24,7 @@ controller** of the data the platform holds.
   answer you.
 - **Why:** to reply to your request and arrange the walkthrough you asked
   for.
-- **Where:** records are stored as leads on the Cuesoft platform. Requests
-  sent before November 2026 may also be held in Airtable, where form records
-  were kept until then.
+- **Where:** records are stored as leads on the Cuesoft platform.
 - **Legal basis:** our legitimate interest in responding to the business
   enquiry you sent us (GDPR Art. 6(1)(f)), and the equivalent legitimate-
   interest basis under the NDPA: you may
@@ -55,9 +53,8 @@ data terms and by the rest of this notice.
   cannot reply to you or record the request without them. The message box
   is optional, and we ask you to keep sensitive personal information out
   of it. We also record the time you accepted the terms.
-- **Who receives it:** the Cuesoft platform stores the record, Airtable
-  holds requests sent before November 2026, and Brevo sends the
-  confirmation email. Airtable and Brevo act as our processors: see
+- **Who receives it:** the Cuesoft platform stores the record, and Brevo sends
+  the confirmation email. Brevo acts as our processor: see
   [processors and platforms](../handling/processors/).
 - **How long we keep it:** what you send us is kept while we deal with your
   application or enquiry, and afterwards only as long as we need it for
